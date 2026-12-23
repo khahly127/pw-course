@@ -34,6 +34,9 @@ export default defineConfig({
     //   mode: 'on',
     //   size: { width: 640, height: 480 }
     // }
+    launchOptions: {
+      args: ['--disable-features=Translate'],
+    },
   },
 
   /* Configure projects for major browsers */
